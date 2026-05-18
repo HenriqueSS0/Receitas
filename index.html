@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top w-100 z-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">Receitas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link mx-2" href="#hero">Início</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#essence">Nossa Essência</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#explore">Sabores</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#app">Aplicativo</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#community">Comunidade</a></li>
+                </ul>
+                <div class="d-flex align-items-center nav-icons">
+                    <i class="bi bi-search text-light"></i>
+                    <i class="bi bi-person text-light ms-3"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 
+    ========================================================================
+       HERO SECTION (Tela Inicial)
+    ========================================================================
+       Esta é a "cara" do site. Ela ocupa 100% da altura da tela (min-height: 100vh).
+       - d-flex: (Bootstrap) Transforma a seção numa caixa Flexbox.
+       - align-items-center: (Bootstrap) Centraliza todo o conteúdo verticalmente.
+       - position-relative: (Bootstrap) Necessário para que possamos colar a imagem gigante da 
+         massa na direita de forma absoluta, sem quebrar o resto do site.
+       - overflow-hidden: Esconde qualquer coisa que "vazar" da seção (como a sombra da imagem).
+    -->
+    <section id="hero" class="hero-section d-flex align-items-center position-relative overflow-hidden"
+        style="background-color: #07120c; min-height: 100vh; padding: 120px 0 60px 0;">
+        <!-- Decoraes de fundo removidas -->
+
+        <div class="container position-relative z-3">
+            <div class="row align-items-center">
+                <div class="col-lg-8 position-relative z-3 text-center text-lg-start">
+                    <h1 class="m-0"
+                        style="font-family: 'DM Serif Display', serif; font-size: clamp(4rem, 12vw, 13rem); line-height: 1.1; color: #f6efe8; font-weight: 400; letter-spacing: -2px; position: relative; z-index: 10;">
+                        Receitas
+                    </h1>
+                    <p class="mt-3 mb-4"
+                        style="color: #df4a22; letter-spacing: 2px; font-size: 1rem; font-weight: 600; text-transform: uppercase;">
+                        Sabor intenso, perfeitamente construído.
+                    </p>
+                    <p class="hero-text mx-auto mx-lg-0"
+                        style="color: rgba(255,255,255,0.8); font-size: 1.1rem; line-height: 1.6; max-width: 100%;">
+                        Receitas é o seu estúdio culinário. <br>
+                        Explore sabores, técnicas e combinações <br>
+                        para criar pratos memoráveis.
+                    </p>
+                    <div class="hero-actions d-flex flex-column flex-lg-row align-items-center justify-content-center justify-content-lg-start gap-4 gap-lg-5 mt-4 mt-lg-5">
+                        <a href="#" class="btn px-5 py-3 rounded-pill"
+                            style="background-color: #df4a22; color: #fff; font-weight: 600; border: none; font-size: 1.1rem;">Explorar
+                            Receitas</a>
+
+                        <!-- Circular Badge -->
+                        <div class="position-relative d-inline-flex align-items-center justify-content-center"
+                            style="width: 110px; height: 110px;">
+                            <span
+                                style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: #f6efe8; z-index: 2; line-height: 1;">R</span>
+                            <svg class="position-absolute w-100 h-100" viewBox="0 0 100 100"
+                                style="animation: spin 20s linear infinite;">
+                                <path id="curve-hero" fill="transparent"
+                                    d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" />
+                                <text font-size="11" fill="rgba(255,255,255,0.8)" letter-spacing="3"
+                                    font-family="'Inter', sans-serif">
+                                    <textPath href="#curve-hero">RECEITAS • RECEITAS • </textPath>
+                                </text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- rea da Imagem (Direita) -->
+        <div class="position-absolute top-0 end-0 h-100 w-50 z-2 d-none d-lg-block">
+            <img src="assets/image.webp" alt="Hero Pasta" class="img-fluid h-100 w-100"
+                style="object-fit: cover; object-position: left center; mix-blend-mode: lighten;">
+        </div>
+        <!-- Imagem alternativa para dispositivos mveis -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 z-1 d-lg-none" style="opacity: 0.3;">
+            <img src="assets/image.webp" alt="Hero Pasta" class="img-fluid h-100 w-100"
+                style="object-fit: cover; object-position: center; mix-blend-mode: lighten;">
+        </div>
+    </section>
+
+    <!-- 
+    ========================================================================
+       NOSSA ESSÊNCIA (O Segredo do Grid e da Responsividade)
+    ========================================================================
+       Aqui demonstramos o poder do Bootstrap (As classes 'row' e 'col').
+       - 'row': Cria uma linha imaginária na tela.
+       - 'col-lg-3': Cria uma coluna que ocupa 3 fatias (de 12) apenas em telas 
+         LARGAS (lg = computadores). No celular, por não ter regra, ele cai 
+         pro padrão que é ocupar 100% da tela (empilhando).
+    -->
+    <section id="essence" class="essence-section p-0 m-0 overflow-hidden" style="background-color: #07120c;">
+        <div class="container-fluid p-0">
+            <div class="row align-items-center g-0">
+                <!-- rea da Imagem (Esquerda) -->
+                <div class="col-lg-3 text-center d-flex align-items-center justify-content-center p-3">
+                    <img src="assets/image2.webp" alt="Ingredientes" class="img-fluid essence-img-left">
+                </div>
+
+                <!-- rea do Texto (Centro) -->
+                <div class="col-lg-5 py-5 px-4 text-center text-lg-start">
+                    <div class="section-subtitle"
+                        style="color: #df4a22; letter-spacing: 2px; font-size: 0.65rem; margin-bottom: 0.5rem;">SOBRE
+                        RECEITAS</div>
+                    <h2 class="essence-title"
+                        style="font-size: 2.5rem; line-height: 1.1; color: #f6efe8; margin-bottom: 1rem;">
+                        Cozinha que <br>
+                        inspira. Comunidade <br>
+                        que <span style="color: #df4a22;">transforma.</span>
+                    </h2>
+                    <p class="essence-text mx-auto mx-lg-0"
+                        style="font-size: 0.85rem; line-height: 1.6; color: rgba(255,255,255,0.8); max-width: 100%; margin-bottom: 1rem;">
+                        Muito mais que um site de receitas: aqui,
+                        você encontra pessoas reais, histórias
+                        inspiradoras e pratos que alimentam o
+                        corpo e a alma. Junte-se a nós e faça
+                        parte dessa transformação.
+                    </p>
+
+                    <hr class="my-3" style="border-color: rgba(255,255,255,0.1);">
+
+                    <div class="row text-center mt-4 mb-2" style="color: #df4a22;">
+                        <div class="col-3 px-1">
+                            <i class="bi bi-people mb-1 d-block" style="font-size: 1.4rem;"></i>
+                            <div style="font-size: 0.6rem; color: #f6efe8; font-weight: 500; line-height: 1.3;">
+                                Comunidade<br>acolhedora</div>
+                        </div>
+                        <div class="col-3 px-1">
+                            <i class="bi bi-patch-check mb-1 d-block" style="font-size: 1.4rem;"></i>
+                            <div style="font-size: 0.6rem; color: #f6efe8; font-weight: 500; line-height: 1.3;">
+                                Receitas<br>testadas</div>
+                        </div>
+                        <div class="col-3 px-1">
+                            <i class="bi bi-lightbulb mb-1 d-block" style="font-size: 1.4rem;"></i>
+                            <div style="font-size: 0.6rem; color: #f6efe8; font-weight: 500; line-height: 1.3;">Dicas
+                                de chefs<br>e nutrição</div>
+                        </div>
+                        <div class="col-3 px-1">
+                            <i class="bi bi-clock mb-1 d-block" style="font-size: 1.4rem;"></i>
+                            <div style="font-size: 0.6rem; color: #f6efe8; font-weight: 500; line-height: 1.3;">
+                                Praticidade<br>para o dia a dia</div>
+                        </div>
+                    </div>
+
+                    <hr class="my-3" style="border-color: rgba(255,255,255,0.1);">
+
+                    <a href="#" class="link-custom mt-1 d-inline-block"
+                        style="font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 1.5px; color: #df4a22;">Conheça
+                        a nossa história <i class="bi bi-arrow-right ms-2"></i></a>
+                </div>
+
+                <!-- rea da Imagem (Direita) -->
+                <div class="col-lg-4 text-center d-flex align-items-center justify-content-center p-3 mt-4 mt-lg-0">
+                    <img src="assets/3section.webp" alt="Essence Direita" class="img-fluid essence-img-right">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seo Explorar -->
+    <section id="explore" class="explore-section position-relative overflow-hidden">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Texto na esquerda -->
+                <div class="col-lg-4 mb-5 mb-lg-0 pe-lg-5 text-center text-lg-start">
+                    <div class="section-subtitle">SABORES</div>
+                    <h2 class="explore-title">
+                        Descubra novos <br>
+                        sabores <span class="highlight">todos</span><br>
+                        <span class="highlight">os dias.</span>
+                    </h2>
+                    <p class="explore-text text-light opacity-75 mt-4 mx-auto mx-lg-0" style="font-size: 0.95rem; line-height: 1.6; max-width: 100%;">
+                        Novas receitas são testadas, aprovadas <br>
+                        e selecionadas pela nossa equipe todos <br>
+                        os dias para você se surpreender.
+                    </p>
+                    <a href="#" class="link-custom mt-4">Ver Receitas <i class="bi bi-arrow-right"></i></a>
+                </div>
+
+                <!-- Cards slider on the right -->
+                <div class="col-lg-8 position-relative">
+                    <div class="d-flex gap-3 overflow-hidden" id="recipe-carousel" style="scroll-behavior: smooth;">
+                        <!-- Carto 1 -->
+                        <div class="recipe-card flex-shrink-0" style="width: 280px; border-radius: 12px;">
+                            <img src="assets/card1.webp" alt="Espaguete Roxo" class="recipe-card-img"
+                                style="opacity: 1;">
+                            <div class="recipe-card-content">
+                                <span class="recipe-badge"
+                                    style="background-color: black; border: none; font-size: 0.55rem; padding: 6px 12px; border-radius: 12px; opacity: 1;">VEGETARIANA</span>
+                                <h3 class="recipe-title text-light mt-2" style="font-size: 1.1rem;">Espaguete Roxo
+                                    com<br>Cremoso de Lavanda</h3>
+                                <div class="recipe-meta text-light mt-2" style="font-size: 0.8rem;">
+                                    <i class="bi bi-clock"></i> 30 minutos
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Carto 2 -->
+                        <div class="recipe-card flex-shrink-0" style="width: 280px; border-radius: 12px;">
+                            <img src="assets/card2.webp" alt="Salada de Laranja" class="recipe-card-img"
+                                style="opacity: 1;">
+                            <div class="recipe-card-content">
+                                <span class="recipe-badge"
+                                    style="background-color: black; border: none; font-size: 0.55rem; padding: 6px 12px; border-radius: 12px; opacity: 1;">SALADA</span>
+                                <h3 class="recipe-title text-light mt-2" style="font-size: 1.1rem;">Salada de
+                                    Laranja<br>Sanguínea e Burrata</h3>
+                                <div class="recipe-meta text-light mt-2" style="font-size: 0.8rem;">
+                                    <i class="bi bi-clock"></i> 20 minutos
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Carto 3 -->
+                        <div class="recipe-card flex-shrink-0" style="width: 280px; border-radius: 12px;">
+                            <img src="assets/card3.webp" alt="Torta de Chocolate" class="recipe-card-img"
+                                style="opacity: 1;">
+                            <div class="recipe-card-content">
+                                <span class="recipe-badge"
+                                    style="background-color: black; border: none; font-size: 0.55rem; padding: 6px 12px; border-radius: 12px; opacity: 1;">SOBREMESA</span>
+                                <h3 class="recipe-title text-light mt-2" style="font-size: 1.1rem;">Torta de
+                                    Chocolate<br>com Avelã e Flor de Sal</h3>
+                                <div class="recipe-meta text-light mt-2" style="font-size: 0.8rem;">
+                                    <i class="bi bi-clock"></i> 45 minutos
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 (Mockup) -->
+                        <div class="recipe-card flex-shrink-0" style="width: 280px; border-radius: 12px;">
+                            <img src="assets/card1.webp" alt="Mockup 1" class="recipe-card-img" style="opacity: 1;">
+                            <div class="recipe-card-content">
+                                <span class="recipe-badge"
+                                    style="background-color: black; border: none; font-size: 0.55rem; padding: 6px 12px; border-radius: 12px; opacity: 1;">NOVIDADE</span>
+                                <h3 class="recipe-title text-light mt-2" style="font-size: 1.1rem;">Risoto de
+                                    Cogumelos<br>Trufados Frescos</h3>
+                                <div class="recipe-meta text-light mt-2" style="font-size: 0.8rem;">
+                                    <i class="bi bi-clock"></i> 40 minutos
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 (Mockup) -->
+                        <div class="recipe-card flex-shrink-0" style="width: 280px; border-radius: 12px;">
+                            <img src="assets/card2.webp" alt="Mockup 2" class="recipe-card-img" style="opacity: 1;">
+                            <div class="recipe-card-content">
+                                <span class="recipe-badge"
+                                    style="background-color: black; border: none; font-size: 0.55rem; padding: 6px 12px; border-radius: 12px; opacity: 1;">SAUDÁVEL</span>
+                                <h3 class="recipe-title text-light mt-2" style="font-size: 1.1rem;">Bowl de
+                                    Quinoa<br>com Abacate e Salmão</h3>
+                                <div class="recipe-meta text-light mt-2" style="font-size: 0.8rem;">
+                                    <i class="bi bi-clock"></i> 25 minutos
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slider arrow -->
+                    <button id="scroll-right-btn" class="slider-btn position-absolute top-50 translate-middle-y"
+                        style="right: 0px; z-index: 10; width: 55px; height: 55px; background: white; border-radius: 50%; box-shadow: -5px 0 20px rgba(0,0,0,0.5);">
+                        <i class="bi bi-chevron-right" style="color: black; font-size: 1.5rem;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+    ========================================================================
+       APP SECTION (O Falso Celular e Efeitos Visuais)
+    ========================================================================
+       Aqui nós recriamos um mockup de smartphone usando apenas CSS!
+       Veja dentro da coluna 'col-lg-4' como usamos bordas grossas (border: 12px) 
+       e bordas arredondadas (border-radius: 40px) em uma simples DIV, junto
+       com 'overflow: hidden' para "enclausurar" a foto do app ali dentro, 
+       fazendo parecer que é uma tela de vidro cortada!
+    -->
+    <section id="app" class="app-section">
+        <div class="dark-bg-right d-none d-lg-block"></div>
+        <div class="container position-relative z-2">
+            <div class="row align-items-center">
+                <div class="col-lg-5 text-center text-lg-start mb-5 mb-lg-0">
+                    <div class="section-subtitle">Seu Caderno de Receitas</div>
+                    <h2 class="app-title mb-4">
+                        Leve Receitas <br>
+                        com <span class="highlight">você.</span>
+                    </h2>
+                    <p class="app-text mx-auto mx-lg-0" style="max-width: 100%;">
+                        Salve suas receitas favoritas, monte listas <br>
+                        de compras, marque o que já fez e cozinhe <br>
+                        com mais praticidade.
+                    </p>
+
+                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start mt-4 gap-3">
+                        <a href="#" class="store-btn">
+                            <i class="bi bi-apple"></i>
+                            <span class="store-btn-text">
+                                <small>Download on the</small>
+                                <strong>App Store</strong>
+                            </span>
+                        </a>
+                        <a href="#" class="store-btn">
+                            <i class="bi bi-google-play"></i>
+                            <span class="store-btn-text">
+                                <small>GET IT ON</small>
+                                <strong>Google Play</strong>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 text-center mt-5 mt-lg-0">
+                    <div class="phone-frame mx-auto position-relative" style="width: 260px; height: 540px; border-radius: 40px; border: 12px solid #1a1a1a; overflow: hidden; background-color: #07120c; filter: drop-shadow(0 25px 35px rgba(0,0,0,0.6));">
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                            <img src="assets/app.webp" alt="App Receitas" style="width: 100%; height: 100%; object-fit: contain; object-position: center;">
+                        </div>
+                        <!-- Detalhe da c�mera estilo iPhone (Dynamic Island) -->
+                        <div class="position-absolute top-0 start-50 translate-middle-x mt-2 rounded-pill shadow-sm" style="width: 80px; height: 22px; background-color: #1a1a1a; z-index: 2;"></div>
+                        <!-- Borda interna suave de reflexo -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100" style="border: 2px solid rgba(255,255,255,0.1); border-radius: 28px; pointer-events: none; z-index: 3;"></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 d-none d-lg-block position-relative">
+                    <div class="wireframe-box rounded-circle mx-auto mb-4"
+                        style="width: 120px; height: 120px; min-height: 120px; font-size: 0.6rem; text-align: center; background: transparent; border-color: rgba(255,255,255,0.2); color: white;">
+                        O SABOR É A<br>R<br>NOSSA LINGUAGEM
+                    </div>
+                    <div class="app-handwritten text-center mt-5">
+                        Baixe, salve,<br>cozinhe,<br>compartilhe.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Se��o da Comunidade -->
+    <section id="community" class="community-section">
+        <div class="position-absolute w-100 h-100 top-0 start-0 m-0 p-0 border-0 rounded-0" style="z-index: 1; background-color: #07120c;">
+            <img src="assets/restaurante.webp" alt="Restaurante" class="w-100 h-100" style="object-fit: cover; object-position: center; opacity: 0.4; mix-blend-mode: lighten;">
+            <!-- Gradiente escuro para manter a legibilidade do texto na esquerda -->
+            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(90deg, #07120c 0%, rgba(7,18,12,0.7) 40%, transparent 100%);"></div>
+        </div>
+        <div class="container community-content">
+            <div class="row">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <div class="section-subtitle text-light">Comunidade</div>
+                    <h2 class="explore-title mb-4 text-light">
+                        Cozinhar é <br>
+                        melhor <span class="highlight">junto.</span>
+                    </h2>
+                    <p class="text-light opacity-75 mb-4 mx-auto mx-lg-0"
+                        style="max-width: 100%; font-weight: 300; font-size: 1.1rem; line-height: 1.6;">
+                        Compartilhe suas criações, inspire outras
+                        pessoas e faça parte de uma comunidade
+                        apaixonada por comida de verdade.
+                    </p>
+                    <a href="#" class="link-custom mt-3">Fazer parte <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodap� -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mb-5 mb-lg-0">
+                    <div class="footer-logo">Receitas</div>
+                    <p class="footer-text">
+                        Ingredientes viram experiências.<br>
+                        E histórias que ficam.
+                    </p>
+                    <div class="social-icons">
+                        <a href="https://instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
+                        <a href="https://pinterest.com" target="_blank"><i class="bi bi-pinterest"></i></a>
+                        <a href="https://youtube.com" target="_blank"><i class="bi bi-youtube"></i></a>
+                        <a href="https://tiktok.com" target="_blank"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-8 offset-lg-1 mb-4 mb-lg-0 pt-lg-3">
+                    <div class="footer-title mb-4">Navegar</div>
+                    <div class="d-flex flex-wrap justify-content-between w-100">
+                        <a href="#hero" class="footer-link m-0">Início</a>
+                        <a href="#essence" class="footer-link m-0">Nossa Essência</a>
+                        <a href="#explore" class="footer-link m-0">Sabores</a>
+                        <a href="#app" class="footer-link m-0">Aplicativo</a>
+                        <a href="#community" class="footer-link m-0">Comunidade</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Estrutura do Modal de Receita -->
+    <div class="modal fade" id="recipeModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0" style="background-color: #f6efe8; border-radius: 24px; overflow: hidden;">
+                <div class="row g-0">
+                    <div class="col-md-5 d-none d-md-block">
+                        <img src="assets/card1.webp" id="modalRecipeImg" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Receita">
+                    </div>
+                    <div class="col-md-7 position-relative">
+                        <button type="button" class="btn-close position-absolute top-0 end-0 m-4" data-bs-dismiss="modal" aria-label="Close" style="z-index: 10;"></button>
+                        <div class="modal-body p-5">
+                            <span class="badge" id="modalRecipeBadge" style="background-color: #df4a22; color: #fff; font-size: 0.65rem; padding: 6px 12px; border-radius: 12px; letter-spacing: 1px;">RECEITA ESPECIAL</span>
+                            <h2 class="mt-3 mb-2" id="modalRecipeTitle" style="font-family: 'DM Serif Display', serif; color: #1a1a1a; font-size: 2.2rem; line-height: 1.1;">Nome da Receita</h2>
+                            <div class="d-flex align-items-center gap-3 mb-4" style="font-size: 0.85rem; color: #666;">
+                                <span><i class="bi bi-clock"></i> <span id="modalRecipeTime">30 minutos</span></span>
+                                <span><i class="bi bi-person"></i> 2 porções</span>
+                            </div>
+                            
+                            <h5 style="color: #df4a22; font-size: 1rem; font-weight: 600; margin-bottom: 1rem;">Ingredientes Principais</h5>
+                            <ul style="color: #4a4a4a; font-size: 0.9rem; line-height: 1.8; padding-left: 1.2rem; margin-bottom: 2rem;">
+                                <li>Azeite de oliva extravirgem</li>
+                                <li>Ervas finas frescas</li>
+                                <li>Pimenta do reino a gosto</li>
+                                <li>Toque de flor de sal</li>
+                            </ul>
+
+                            <button class="btn w-100 rounded-pill py-3" style="background-color: #07120c; color: #f6efe8; font-weight: 600; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                                Ver Modo de Preparo Completo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Script Customizado (Nosso JS) -->
+    <script src="js.js"></script>
+</body>
+
+</html>
+

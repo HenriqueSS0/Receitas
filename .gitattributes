@@ -1,0 +1,3 @@
+# Ignora o script Python nas estatísticas de linguagem do GitHub
+# Assim seu repositório vai mostrar 100% focado em Front-end (HTML, CSS, JS)
+convert.py linguist-vendored
